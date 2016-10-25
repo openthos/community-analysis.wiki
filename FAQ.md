@@ -3,6 +3,7 @@
  - [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)  
 
 ***
+
 <p id="no_1"/>
 1. 经常休眠  
 **现象：**除了第一次启动外，每次开机和切换电源后，会导致设置中的休眠时间失效   
