@@ -1,4 +1,4 @@
 目录：
- - [安装](https://github.com/openthos/community-analysis/wiki/openthos%E5%AE%89%E8%A3%85)
- - [准备编译](https://github.com/openthos/community-analysis/wiki/OPENTHOS%E4%B8%8B%E7%BC%96%E8%AF%91OPENTHOS)
+ - [安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85)
+ - [准备&编译](https://github.com/openthos/community-analysis/wiki/%E5%87%86%E5%A4%87&%E7%BC%96%E8%AF%91)
  - [FAQ](https://github.com/openthos/community-analysis/wiki/FAQ)
