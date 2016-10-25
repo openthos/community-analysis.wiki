@@ -1,6 +1,6 @@
 # OPENTHOS OTO FAQ
 * 目录
- - [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)  
+ - [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#id=no_1)  
 
 ***
 1. 经常休眠  
