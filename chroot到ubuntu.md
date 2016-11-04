@@ -1,6 +1,6 @@
 ## chroot 到ubuntu 根
 
- 1. 首先安装ubuntu(一定要装英文版，中文会有各种乱码问题）， 然后安装openthos到硬盘不同两个分区（以下假设sda2为ubuntu）
+ 1. 首先安装ubuntu15.10(一定要装英文版，中文会有各种乱码问题，另外16.04 chroot后 apt-get无法使用）， 然后安装openthos到硬盘不同两个分区（以下假设sda2为ubuntu）
    > _安装具体问题见[安装](/home/gordon/data/iso/tmp)_
 
  2. 进入openthos,并启动终端，将ubuntu盘符挂载到一个自己目录下  
