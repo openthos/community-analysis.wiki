@@ -1,18 +1,13 @@
 ##openthos下chroot 到arch linux运行android stdio等图形应用
 
-1. 准备工作
+1. 准备工作  
+    在安装openthos前，多分配一个分区（用于存arch linux文件系统）
 
-_将已经安装/配置好的arch linux压缩包拷贝到本地，为即将安装openthos分配3个分区，
- 为arch linux分配一个单独的ext4分区。_
- 
-注：如果已经安装了openthos，仅在分配一个arch linux的分区就可以了
+    如果已经安装完openthos，可以重新启动openthos安装程序， 选择Normal install->manuall install->create/modify partitions
+    ，在free 部分创建一个50G-200G的分区待用。
 
-分区和拷贝步骤：
-
-  1.首先u盘启动ubuntu live cd
-
-  2.用gparted 进行分区，假设分区格式如下：（分区和拷贝操作，仅以此方式为例）
-
+    进入已安装好的openthos，如未安装， 可参见[安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85)
+    
 |分区   |大小   |文件系统格式|用途|
 |----|:----:|:-----:|:----:|
 |sda1| 8G   | FAT32 |openthos EFI分区|
