@@ -68,6 +68,6 @@
 
   打开一个终端
 
-  `cd /opt/android_studio/bin`
+  `cd /opt/android-studio/bin`
 
   `./studio.sh`
