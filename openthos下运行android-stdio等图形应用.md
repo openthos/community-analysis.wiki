@@ -66,4 +66,4 @@ _将已经安装/配置好的arch linux压缩包拷贝到本地，为即将安�
   
   `./linuxgui.sh`
   
-  6.回到图形界面，启动应用进入linux环境， 打开终端，运行/opt 下的android stdio吧
+  6.现在可以回到图形界面，启动应用进入linux环境， 打开终端，运行/opt下的android stdio吧
