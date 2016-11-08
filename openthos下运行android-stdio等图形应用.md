@@ -20,7 +20,7 @@
 
   `su` (切换到root用户操作）
   
-  `mkfs.ext2 /dev/block/sda4` （格式化预留磁盘）
+  `mkfs.ext2 /dev/block/sda4` （格式化预留磁盘，目前openthos工具格式化仅支持ext2，也可以预先格式化为ext4，则后面mount时也改为ext4）
 
   4.在/data/下创建一个挂载点， 将arch linux 分区挂载到本地路径  
   
@@ -46,18 +46,18 @@
   
   `chmod 777 mount-static arch prearch` （增加脚本/应用可执行权限）
   
-   修改prearch脚本第一行，将sda7 改为sda4  （修改
+   修改prearch脚本第一行，将sda7 改为sda4 ，并将ext4 改为ext2 （修改mount 所挂在盘符和文件系统）
   
   4.运行脚本chroot到 arch linux
   
-  `prearch`
+  `prearch` （mount所有chroot 所需的分区， 创建应用所需文件目录）
   
-  `arch`
+  `arch` （更改环境变量，chroot）
   
   5.在arch linux上启动图形wayland服务westen
   
   openthos 终端下`wm size`查看下当前分辨率：如结果为1920x1080
   
-  `./linuxgui.sh`
+  `./linuxgui.sh 1920 1080`
   
   6.现在可以回到图形界面，启动应用进入linux环境， 打开终端，运行/opt下的android stdio吧
