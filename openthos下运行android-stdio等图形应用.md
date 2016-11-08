@@ -40,7 +40,7 @@
   
   `cp arch mount-static prearch /system/bin/` （将两个脚本和一个重新编译的mount拷贝到本地）
   
-  3.修改脚本内容（脚本中指定的路径和权限）
+  6.修改脚本内容（脚本中指定的路径和权限）
   
   `cd /system/bin/`
   
@@ -48,19 +48,19 @@
   
    修改prearch脚本第一行，将sda7 改为sda4 ，并将ext4 改为ext2 （修改mount 所挂在盘符和文件系统）
   
-  4.运行脚本chroot到 arch linux
+  7.运行脚本chroot到 arch linux
   
   `prearch` （mount所有chroot 所需的分区， 创建应用所需文件目录）
   
   `arch` （更改环境变量，chroot）
   
-  5.在arch linux上启动图形wayland服务westen
+  8.在arch linux上启动图形wayland服务westen
   
   openthos 终端下`wm size`查看下当前分辨率：如结果为1920x1080
   
   `./linuxgui.sh 1920 1080`
   
-  6.现在可以回到图形界面，启动应用进入linux环境， 打开终端，运行/opt下的android stdio吧
+  9.现在可以回到图形界面，启动应用进入linux环境， 打开终端，运行/opt下的android stdio吧
 
   打开一个终端
 
