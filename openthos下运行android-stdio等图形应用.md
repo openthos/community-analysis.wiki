@@ -3,11 +3,7 @@
 1. 准备工作  
     在安装openthos前，多分配一个分区（用于存arch linux文件系统）
 
-    如果已经安装完openthos，可以u盘启动openthos安装程序， 选择  
- `OTO Install（Normal install）->manuall install->create/modify partitions`  
-    在free 部分创建一个50G以上的分区待用，创建完成后，选择write，然后选择quite推出分区界面，此时按下ctl + alt + del重新启动系统
-
-    进入已安装好的openthos，如未安装， 可参见[安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85)
+    如果已经安装完openthos，可以u盘启动ubuntu live cd重新增加一个分区，安装和分区可参见[安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85)
     
 用到的分区格式可以参考，如下：
 
