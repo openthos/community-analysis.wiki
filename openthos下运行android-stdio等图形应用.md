@@ -3,7 +3,8 @@
 1. 准备工作  
     在安装openthos前，多分配一个分区（用于存arch linux文件系统）
 
-    如果已经安装完openthos，可以重新启动openthos安装程序， 选择Normal install->manuall install->create/modify partitions
+    如果已经安装完openthos，可以重新启动openthos安装程序， 选择  
+ `Normal install->manuall install->create/modify partitions`
     ，在free 部分创建一个50G以上的分区待用。
 
     进入已安装好的openthos，如未安装， 可参见[安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85)
