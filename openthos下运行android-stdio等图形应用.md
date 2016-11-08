@@ -4,11 +4,12 @@
     在安装openthos前，多分配一个分区（用于存arch linux文件系统）
 
     如果已经安装完openthos，可以重新启动openthos安装程序， 选择Normal install->manuall install->create/modify partitions
-    ，在free 部分创建一个50G-200G的分区待用。
+    ，在free 部分创建一个50G以上的分区待用。
 
     进入已安装好的openthos，如未安装， 可参见[安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85)
     
 用到的分区格式可以参考，如下：
+
 |分区   |大小   |文件系统格式|用途|
 |----|:----:|:-----:|:----:|
 |sda1| 8G   | FAT32 |openthos EFI分区|
