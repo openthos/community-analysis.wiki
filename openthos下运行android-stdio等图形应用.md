@@ -54,6 +54,8 @@ _将已经安装/配置好的arch linux压缩包拷贝到本地，为即将安�
   
   `chmod 777 mount-static arch prearch`
   
+   修改prearch脚本第一行，将sda7 改为sda4
+  
   4.运行脚本chroot到 arch linux
   
   `prearch`
