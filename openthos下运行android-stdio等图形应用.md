@@ -57,6 +57,8 @@
   8.在arch linux上启动图形wayland服务westen
   
   openthos 终端下`wm size`查看下当前分辨率：如结果为1920x1080
+
+  `cd /`
   
   `./linuxgui.sh 1920 1080`
   
