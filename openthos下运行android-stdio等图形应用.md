@@ -1,0 +1,69 @@
+##openthos下chroot 到arch linux运行android stdio等图形应用
+
+1. 准备工作
+
+_将已经安装/配置好的arch linux压缩包拷贝到本地，为即将安装openthos分配3个分区，
+ 为arch linux分配一个单独的ext4分区。_
+ 
+注：如果已经安装了openthos，仅在分配一个arch linux的分区就可以了
+
+分区和拷贝步骤：
+
+  1.首先u盘启动ubuntu live cd
+
+  2.用gparted 进行分区，假设分区格式如下：（分区和拷贝操作，仅以此方式为例）
+
+|分区   |大小   |文件系统格式|用途|
+|----|:----:|:-----:|:----:|
+|sda1| 8G   | FAT32 |openthos EFI分区|
+|sda2|2G|ext4|openthos system分区|
+|sda3|40G|ext4|openthos data 分区|
+|sda4|200G|ext4|arch linux 系统/数据分区|
+
+  3.将arch linux 解压到sda4分区上
+  
+  `mount /dev/sda4 /mnt`
+  
+  `cd /mnt`
+  
+  内网拷贝：`scp lh@192.168.0.180:/home/lh/archlinux.tar.gz .`
+  
+  网盘链接：×××
+  
+  `tar xvf archlinux.tar.gz`
+  
+  4.重启系统，进入已安装好的openthos，如未安装， 可参见 安装
+
+2. 进入openthos配置和使用
+
+  1.在/data/下创建一个挂载点， 将arch linux 分区挂载到本地路径  
+  
+  `mkdir /data/archlinux`
+  
+  `mount -t ext4 /dev/block/sda4 /data/arch`
+  
+  2.将/arch/data 下的配置脚本文件、应用拷贝到本地
+  
+  `cd /data/arch`
+  
+  `cp arch mount-static prearch /system/bin/`
+  
+  3.修改脚本内容（脚本中指定的路径和权限）
+  
+  `cd /system/bin/`
+  
+  `chmod 777 mount-static arch prearch`
+  
+  4.运行脚本chroot到 arch linux
+  
+  `prearch`
+  
+  `arch`
+  
+  5.在arch linux上启动图形wayland服务westen
+  
+  openthos 终端下`wm size`查看下当前分辨率：如结果为1920x1080
+  
+  `./linuxgui.sh`
+  
+  6.回到图形界面，启动应用进入linux环境， 打开终端，运行/opt 下的android stdio吧
