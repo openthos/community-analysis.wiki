@@ -32,7 +32,7 @@ _将已经安装/配置好的arch linux压缩包拷贝到本地，为即将安�
   
   `tar xvf archlinux.tar.gz`
   
-  4.重启系统，进入已安装好的openthos，如未安装， 可参见 安装
+  4.重启系统，进入已安装好的openthos，如未安装， 可参见[安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85)
 
 2. 进入openthos配置和使用
 
