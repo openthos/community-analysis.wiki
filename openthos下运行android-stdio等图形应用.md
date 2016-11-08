@@ -61,8 +61,10 @@
   `cd /`
   
   `./linuxgui.sh 1920 1080`
+
+  9.切换回openthos桌面，打开应用oto virtual...
   
-  9.现在可以回到图形界面，启动应用进入linux环境， 打开终端，运行/opt下的android stdio吧
+  10.现在可以启动应用进入linux环境， 打开终端，运行/opt下的android stdio吧
 
   打开一个终端
 
