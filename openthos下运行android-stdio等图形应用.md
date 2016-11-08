@@ -14,33 +14,31 @@
 |sda3|40G|ext4|openthos data 分区|
 |sda4|200G|ext4|arch linux 系统/数据分区|
 
-  3.打开终端，格式化
+  2.重新启动系统，进入openthos
+
+  3.打开终端，格式化为arch 留出的分区，以sda4为例：（sda× ×为你为arch linux所留文件系统分区，此处要记住）
+
+  `su` (切换到root用户操作）
   
-  `mount /dev/sda4 /mnt`
+  `mkfs.ext2 /dev/block/sda4` （格式化预留磁盘）
+
+  4.在/data/下创建一个挂载点， 将arch linux 分区挂载到本地路径  
   
-  `cd /mnt`
+  `mkdir /data/archlinux` (创建一个目录，挂载arch linux盘符）
+
+  `mount -t ext2 /dev/block/sda4 /data/archlinux` （将分好的分区挂在到分好的目录下）
+
+  `cd /data/archlinux`
   
-  内网拷贝：`scp lh@192.168.0.180:/home/lh/archlinux.tar.gz .`
+  内网拷贝：`scp lh@192.168.0.180:/home/lh/archlinux.tar.gz .` （将已经安装配置好的arch linux文件系统拷贝到本地）
   
   网盘链接：×××
   
-  `tar xvf archlinux.tar.gz`
+  `tar xvf archlinux.tar.gz` （解压拷贝过来的压缩包）
   
-  4.重启系统，进入已安装好的openthos，如未安装， 可参见[安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85)
-
-2. 进入openthos配置和使用
-
-  1.在/data/下创建一个挂载点， 将arch linux 分区挂载到本地路径  
+  5.将/archlinux/data 下的配置脚本文件、应用拷贝到本地
   
-  `mkdir /data/archlinux`
-  
-  `mount -t ext4 /dev/block/sda4 /data/arch`
-  
-  2.将/arch/data 下的配置脚本文件、应用拷贝到本地
-  
-  `cd /data/arch`
-  
-  `cp arch mount-static prearch /system/bin/`
+  `cp arch mount-static prearch /system/bin/` （将两个脚本和一个重新编译的mount拷贝到本地）
   
   3.修改脚本内容（脚本中指定的路径和权限）
   
