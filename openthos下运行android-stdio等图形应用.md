@@ -8,6 +8,7 @@
 
     进入已安装好的openthos，如未安装， 可参见[安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85)
     
+用到的分区格式可以参考，如下：
 |分区   |大小   |文件系统格式|用途|
 |----|:----:|:-----:|:----:|
 |sda1| 8G   | FAT32 |openthos EFI分区|
