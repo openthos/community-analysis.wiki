@@ -44,9 +44,9 @@
   
   `cd /system/bin/`
   
-  `chmod 777 mount-static arch prearch`
+  `chmod 777 mount-static arch prearch` （增加脚本/应用可执行权限）
   
-   修改prearch脚本第一行，将sda7 改为sda4
+   修改prearch脚本第一行，将sda7 改为sda4  （修改
   
   4.运行脚本chroot到 arch linux
   
