@@ -3,7 +3,9 @@
  [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/openthos%E5%AE%89%E8%A3%85#install1)  
  [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/openthos%E5%AE%89%E8%A3%85#install2)  
  [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1) 
-
+ [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
+ [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
+ [Terminal 切屏方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_4)   
 ***
 <p id="no_1" name="no_1">
 1. 经常休眠, 除了第一次启动外，每次开机和切换电源后，会导致设置中的休眠时间失效
