@@ -32,7 +32,7 @@
   
   内网拷贝：`scp lh@192.168.0.180:/home/lh/archlinux.tar.gz .` （将已经安装配置好的arch linux文件系统拷贝到本地）
   
-  网盘链接：×××
+  网盘链接：[https://pan.baidu.com/s/1mi2iUW4](https://pan.baidu.com/s/1mi2iUW4)
   
   `tar xvf archlinux.tar.gz` （解压拷贝过来的压缩包）
   
