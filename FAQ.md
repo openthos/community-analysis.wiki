@@ -1,7 +1,7 @@
 # OPENTHOS OTO FAQ
 * 目录  
- [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/openthos%E5%AE%89%E8%A3%85#install1)  
- [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/openthos%E5%AE%89%E8%A3%85#install2)  
+ [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)  
+ [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)  
  [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1) 
  [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
  [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
