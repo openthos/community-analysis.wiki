@@ -8,7 +8,8 @@
  [Terminal 切屏方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_4)   
  [命令行与界面之间的切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_5)   
  [命令行模式下查看设备IP](https://github.com/openthos/community-analysis/wiki/FAQ#no_6)   
- [](https://github.com/openthos/community-analysis/wiki/FAQ#no_7)   
+ [chroot后 终端显示位置混乱](https://github.com/openthos/community-analysis/wiki/FAQ#no_7)   
+ [终端显示字体太小](https://github.com/openthos/community-analysis/wiki/FAQ#no_8)   
 ***
 
 <p id="no_1" name="no_1">
@@ -44,11 +45,11 @@
 > **解决办法：** $ netcfg(相当于linux下的ifconfig)
 
 <p id="no_7" name="no_7">
-7. chroot到arch 或者ubuntu后 终端显示出现显示位置混乱
+7. chroot到arch 或者ubuntu后 终端显示出现位置混乱
 </p>  
 > **解决办法：** 确认 /etc/profile 中设置的cols  LINE 是否太大了，即每行的字符数，总共能显示多少列的字符数设置是否太大了，调整字体后，该值需要重新调整。
 
-<p id="no_7" name="no_7">
+<p id="no_8" name="no_8">
 8. 终端显示字体太小
 </p>  
 > **解决办法：** 在终端右上角设置中，首选项里，可以进行字体调节，调节后需要关闭所有终端，重启后生效
