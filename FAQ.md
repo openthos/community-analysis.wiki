@@ -10,6 +10,7 @@
  [命令行模式下查看设备IP](https://github.com/openthos/community-analysis/wiki/FAQ#no_6)   
  [](https://github.com/openthos/community-analysis/wiki/FAQ#no_7)   
 ***
+
 <p id="no_1" name="no_1">
 1. 经常休眠, 除了第一次启动外，每次开机和切换电源后，会导致设置中的休眠时间失效
 </p>
@@ -42,7 +43,12 @@
 </p>  
 > **解决办法：** $ netcfg(相当于linux下的ifconfig)
 
-<p id="no_6" name="no_6">
-6. chroot到arch 或者ubuntu后 终端显示出现显示位置混乱
+<p id="no_7" name="no_7">
+7. chroot到arch 或者ubuntu后 终端显示出现显示位置混乱
 </p>  
 > **解决办法：** 确认 /etc/profile 中设置的cols  LINE 是否太大了，即每行的字符数，总共能显示多少列的字符数设置是否太大了，调整字体后，该值需要重新调整。
+
+<p id="no_7" name="no_7">
+8. 终端显示字体太小
+</p>  
+> **解决办法：** 在终端右上角设置中，首选项里，可以进行字体调节，调节后需要关闭所有终端，重启后生效
