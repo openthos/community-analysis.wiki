@@ -14,6 +14,7 @@
 2.UEFI和legacy，启动项的选择
 
   关于UEFI和legacy，可以去百度百科查看下UEFI的词条[UEFI](http://baike.baidu.com/link?url=bdOn2PzRgdzSEM9qX4bUnjK0QmzsxBpn55sPKqP1yJb_bngqSzSPDrKVyizv4loiBdlzNw-m6Fs8mpXXoFv2qK)
+
   简单来说就是UEFI是较新的一个引导方式的标准，legacy是较旧的遗留下来的引导方式（BIOS中 支持CSM 即为支持此种模式），UEFI引导方式依赖硬盘上一个文件系统为vfat（fat32、fat16）的EFI分区，多数情况下能更快的引导系统启动。
 
   另外个人认为UEFI方式对GPT的硬盘有更好的支持，而legacy有时会用到mbr（msdos分区表前1024字节），所以用GPT分区表的硬盘时有时会多些麻烦（即便GPT分区表前1024字节未用也未定义）。
