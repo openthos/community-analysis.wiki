@@ -26,8 +26,19 @@
 三.开始安装
   选择OTO install（Normal install）
 ![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/7.JPG)
-![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/7.JPG)
-![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/7.JPG)
-![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/7.JPG)
-![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/7.JPG)
-![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/7.JPG)
+  选择手动安装，否则会格式化掉整个硬盘
+![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/8.JPG)
+  依次选择曾经分好的3个分区，先选择EFI分区
+![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/9.JPG)
+  格式化EFI分区（如果还有其它系统，且引导安装在该分区可以选择第一项不格式化）
+![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/10.JPG)
+  选择system存放分区
+![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/11.JPG)
+  格式化
+![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/12.JPG)
+  选择dataimg存放分区
+![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/13.JPG)
+  格式化
+![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/14.JPG)
+![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/15.JPG)
+![](https://github.com/openthos/community-analysis/blob/master/pic/installOPENTHOS_pic/16.JPG)
