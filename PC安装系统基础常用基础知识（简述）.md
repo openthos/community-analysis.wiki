@@ -21,8 +21,12 @@
 
 2.磁盘分区和文件系统
 
-  磁盘分区最常用的为msdos和GPT，这里要注意的是msdos最多只能有3个主分区一个逻辑分区，而GPT没有限制。
+  PC磁盘分区最常用的为msdos和GPT，这里要注意的是msdos最多只能有3个主分区一个逻辑分区，而GPT没有限制。另外legacy的引导方式往往去写mbr（msdos分区表，前1024字节），而GPT并没有mbr，所以往往在legacy引导时用msdos分区表能减少出现问题的可能（当然每种方式都能实现，只是怕有时候并不支持此种方式），EFI引导时无所谓，但需要更多的分区（EFI分区）。
 
   文件系统：
-
+  EFI：vfat（fat32、fat16）
+  android system、data：ext4 ext3
+  windows：ntfs fat
 3.u盘启动盘的制作
+  linux常用命令：dd if=xxx.iso of=/dev/sdxy bs=2M  && sync
+  win 如uartiso等
