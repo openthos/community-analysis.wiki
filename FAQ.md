@@ -74,3 +74,8 @@
 12. 看PDF的时候使用Adobe无法用滚轮翻页
 </p>  
 > **解决办法：** 目前未修复此问题的情况下，可以用WPS打开PDF文件查看，可以滚轮正常翻页。
+
+<p id="no_13" name="no_13">
+13. chroot到arch后，和android文件共享问题
+</p>  
+> **解决办法：** chroot后仅仅是 / 为原来的/data/archlinux目录， 在/data/archlinux目录下的内容是chroot前后都能访问的地方。
