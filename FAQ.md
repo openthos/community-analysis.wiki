@@ -1,15 +1,15 @@
 # OPENTHOS OTO FAQ
 * 目录  
- [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)  
- [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)  
- [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)   
- [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
- [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
- [Terminal 切屏方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_4)   
- [命令行与界面之间的切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_5)   
- [命令行模式下查看设备IP](https://github.com/openthos/community-analysis/wiki/FAQ#no_6)   
- [chroot后 终端显示位置混乱](https://github.com/openthos/community-analysis/wiki/FAQ#no_7)   
- [终端显示字体太小](https://github.com/openthos/community-analysis/wiki/FAQ#no_8)   
+ - 文章 [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)  
+ - 文章 [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)  
+ - 1 [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)   
+ - 2 [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
+ - 3 [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
+ - 4 [Terminal 切屏方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_4)   
+ - 5 [命令行与界面之间的切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_5)   
+ - 6 [命令行模式下查看设备IP](https://github.com/openthos/community-analysis/wiki/FAQ#no_6)   
+ - 7 [chroot后 终端显示位置混乱](https://github.com/openthos/community-analysis/wiki/FAQ#no_7)   
+ - 8 [终端显示字体太小](https://github.com/openthos/community-analysis/wiki/FAQ#no_8)   
 ***
 
 <p id="no_1" name="no_1">
