@@ -10,6 +10,11 @@
  - 6 [命令行模式下查看设备IP](https://github.com/openthos/community-analysis/wiki/FAQ#no_6)   
  - 7 [chroot后 终端显示位置混乱](https://github.com/openthos/community-analysis/wiki/FAQ#no_7)   
  - 8 [终端显示字体太小](https://github.com/openthos/community-analysis/wiki/FAQ#no_8)   
+ - 9 [调整浏览器browser字体显示大小](https://github.com/openthos/community-analysis/wiki/FAQ#no_9)  
+ - 10 [终端中或者as中回退键不好用](https://github.com/openthos/community-analysis/wiki/FAQ#no_10)  
+ - 11 [如何使用打印机](https://github.com/openthos/community-analysis/wiki/FAQ#no_11)  
+ - 12 [看PDF的时候使用Adobe无法用滚轮翻页](https://github.com/openthos/community-analysis/wiki/FAQ#no_12)  
+ - 13 [chroot到arch后，和android文件共享问题](https://github.com/openthos/community-analysis/wiki/FAQ#no_13)  
 ***
 
 <p id="no_1" name="no_1">
