@@ -104,3 +104,10 @@
 17. 输入法无法切换失效
 </p>  
 > **解决办法：** 设置中，重新点击输入法，推荐尝试谷歌输入法，或者搜狗输入法
+
+<p id="no_13" name="no_13">
+18. 拷贝其它分区内容（非openthos盘符），到openthos下
+</p>  
+> **解决办法：** 将其它盘符mount到本地目录，用cp命令拷贝过来，如其它盘符为ext4文件系统的sda4  
+ `mount -t ext4 /dev/block/sda4 /data/mountpoint`  
+ `cp /data/mountpoint/anyfile /data/anywhere/`  
