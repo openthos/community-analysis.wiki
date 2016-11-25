@@ -28,9 +28,9 @@
 1. [chroot到arch后，和android文件共享问题](https://github.com/openthos/community-analysis/wiki/FAQ#no_13)  
  
 
-<p id="no_1" name="no_1">
+<p id="no_1" name="no_1"></p>
 1. 经常休眠, 除了第一次启动外，每次开机和切换电源后，会导致设置中的休眠时间失效
-</p>
+
 > **解决办法：** 进入设置页面，如下操作可避免休眠问题  
 > 每次开机，切换电源时 `电源管理->休眠`  
 > 打开`电源管理->不锁定屏幕`  
