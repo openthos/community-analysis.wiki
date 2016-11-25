@@ -3,6 +3,7 @@
 1. [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)  
 1. [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)  
 1. [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)
+1. 安装完openthos后一般要做的事情是啥
 1. 如何安装软件包
 1. 如何安装和设置输入法   
 1. [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
