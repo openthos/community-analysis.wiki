@@ -2,7 +2,9 @@
 ## 目录  
 1. [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)  
 1. [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)  
-1. [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)   
+1. [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)
+1. 如何安装软件包
+1. 如何安装和设置输入法   
 1. [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
 1. [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
 1. [Terminal 切屏方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_4)   
@@ -15,7 +17,7 @@
 1. [如何使用打印机](https://github.com/openthos/community-analysis/wiki/FAQ#no_11)  
 1. [看PDF的时候使用Adobe无法用滚轮翻页](https://github.com/openthos/community-analysis/wiki/FAQ#no_12)  
 1. [chroot到arch后，和android文件共享问题](https://github.com/openthos/community-analysis/wiki/FAQ#no_13)  
-1. [[]] 
+ 
 
 <p id="no_1" name="no_1">
 1. 经常休眠, 除了第一次启动外，每次开机和切换电源后，会导致设置中的休眠时间失效
