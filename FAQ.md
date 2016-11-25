@@ -13,6 +13,7 @@
 1. 我喜欢命令行操作，如何使用命令行工具
 1. 是只是编辑一般的文本文件, 应该用哪种软件比较好 
 1. 我想编辑doc文件, 应该如何做
+1. 如何在线升级openthos
 1. [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
 1. [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
 1. [Terminal 切屏方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_4)   
