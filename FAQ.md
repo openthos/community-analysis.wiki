@@ -1,21 +1,21 @@
 # OPENTHOS OTO FAQ
-* 目录  
- 1. [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)  
- 1. [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)  
- 1. [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)   
- - 2 [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
- - 3 [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
- - 4 [Terminal 切屏方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_4)   
- - 5 [命令行与界面之间的切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_5)   
- - 6 [命令行模式下查看设备IP](https://github.com/openthos/community-analysis/wiki/FAQ#no_6)   
- - 7 [chroot后 终端显示位置混乱](https://github.com/openthos/community-analysis/wiki/FAQ#no_7)   
- - 8 [终端显示字体太小](https://github.com/openthos/community-analysis/wiki/FAQ#no_8)   
- - 9 [调整浏览器browser字体显示大小](https://github.com/openthos/community-analysis/wiki/FAQ#no_9)  
- - 10 [终端中或者as中回退键不好用](https://github.com/openthos/community-analysis/wiki/FAQ#no_10)  
- - 11 [如何使用打印机](https://github.com/openthos/community-analysis/wiki/FAQ#no_11)  
- - 12 [看PDF的时候使用Adobe无法用滚轮翻页](https://github.com/openthos/community-analysis/wiki/FAQ#no_12)  
- - 13 [chroot到arch后，和android文件共享问题](https://github.com/openthos/community-analysis/wiki/FAQ#no_13)  
-***
+## 目录  
+1.  [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)  
+1.  [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)  
+1.  [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)   
+1.  [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
+1.  [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
+1.  [Terminal 切屏方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_4)   
+1.  [命令行与界面之间的切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_5)   
+1.  [命令行模式下查看设备IP](https://github.com/openthos/community-analysis/wiki/FAQ#no_6)   
+1.  [chroot后 终端显示位置混乱](https://github.com/openthos/community-analysis/wiki/FAQ#no_7)   
+1.  [终端显示字体太小](https://github.com/openthos/community-analysis/wiki/FAQ#no_8)   
+1.  [调整浏览器browser字体显示大小](https://github.com/openthos/community-analysis/wiki/FAQ#no_9)  
+1.  [终端中或者as中回退键不好用](https://github.com/openthos/community-analysis/wiki/FAQ#no_10)  
+1.  [如何使用打印机](https://github.com/openthos/community-analysis/wiki/FAQ#no_11)  
+1.  [看PDF的时候使用Adobe无法用滚轮翻页](https://github.com/openthos/community-analysis/wiki/FAQ#no_12)  
+1.  [chroot到arch后，和android文件共享问题](https://github.com/openthos/community-analysis/wiki/FAQ#no_13)  
+
 
 <p id="no_1" name="no_1">
 1. 经常休眠, 除了第一次启动外，每次开机和切换电源后，会导致设置中的休眠时间失效
