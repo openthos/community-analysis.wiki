@@ -8,7 +8,10 @@
 1. 如何安装和设置输入法 
 1. 常用的办公软件是啥
 1. 常用的上网软件有哪些?
-1. 如何看视频或电影?  
+1. 如何看视频或电影? 
+1. 如何进行软件开发?
+1. 我喜欢命令行操作，如何使用命令行工具
+1. 是只是编辑一般的文本文件, 应该用哪种软件比较好 
 1. [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
 1. [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
 1. [Terminal 切屏方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_4)   
