@@ -29,6 +29,7 @@
 1. [如何使用打印机](https://github.com/openthos/community-analysis/wiki/FAQ#no_11)  
 1. [看PDF的时候使用Adobe无法用滚轮翻页](https://github.com/openthos/community-analysis/wiki/FAQ#no_12)  
 1. [chroot到arch后，和android文件共享问题](https://github.com/openthos/community-analysis/wiki/FAQ#no_13)  
+1. [泰捷视频无法播放视频](https://github.com/openthos/community-analysis/wiki/FAQ#no_14)  
  
 
 <p id="no_3" name="no_3"></p> 
@@ -124,4 +125,7 @@
 18. 拷贝其它分区内容（非openthos盘符），到openthos下   
 > **解决办法：** 将其它盘符mount到本地目录，用cp命令拷贝过来，如其它盘符为ext4文件系统的sda4  
  `mount -t ext4 /dev/block/sda4 /data/mountpoint`  
- `cp /data/mountpoint/anyfile /data/anywhere/`  
+ `cp /data/mountpoint/anyfile /data/anywhere/`   
+<p id="no_13" name="no_17"></p>  
+1. 泰捷视频无法播放视频     
+> **解决办法：** 打开泰捷视频后，等待一小段时间，视频可以正常播放    
