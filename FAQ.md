@@ -5,7 +5,10 @@
 1. [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)
 1. 安装完openthos后一般要做的事情是啥
 1. 如何安装软件包
-1. 如何安装和设置输入法   
+1. 如何安装和设置输入法 
+1. 常用的办公软件是啥
+1. 常用的上网软件有哪些?
+1. 如何看视频或电影?  
 1. [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
 1. [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
 1. [Terminal 切屏方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_4)   
