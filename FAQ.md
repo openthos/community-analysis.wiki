@@ -1,8 +1,10 @@
 # OPENTHOS OTO FAQ
 ## 目录  
-1. [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)  
-1. [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)  
-1. [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)
+### 安装  
+ - [oto_img镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install1)  
+ - [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)  
+
+### 常见问题
 1. 安装完openthos后一般要做的事情是啥
 1. 如何安装软件包
 1. 如何安装和设置输入法 
@@ -14,6 +16,7 @@
 1. 是只是编辑一般的文本文件, 应该用哪种软件比较好 
 1. 我想编辑doc文件, 应该如何做
 1. 如何在线升级openthos
+1. [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)
 1. [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
 1. [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
 1. [Terminal 切屏方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_4)   
@@ -28,6 +31,42 @@
 1. [chroot到arch后，和android文件共享问题](https://github.com/openthos/community-analysis/wiki/FAQ#no_13)  
  
 
+<p id="no_3" name="no_3"></p> 
+3. 安装完openthos后一般要做的事情是啥 
+**解决办法：**    
+<p id="no_3" name="no_3"></p> 
+3. 调整分辨率  
+**解决办法：** wm size 1024x768 (如调节为1024x768）   
+<p id="no_3" name="no_3"></p> 
+3. 调整分辨率  
+**解决办法：** wm size 1024x768 (如调节为1024x768）   
+<p id="no_3" name="no_3"></p> 
+3. 调整分辨率  
+**解决办法：** wm size 1024x768 (如调节为1024x768）   
+<p id="no_3" name="no_3"></p> 
+3. 调整分辨率  
+**解决办法：** wm size 1024x768 (如调节为1024x768）   
+<p id="no_3" name="no_3"></p> 
+3. 调整分辨率  
+**解决办法：** wm size 1024x768 (如调节为1024x768）   
+<p id="no_3" name="no_3"></p> 
+3. 调整分辨率  
+**解决办法：** wm size 1024x768 (如调节为1024x768）   
+<p id="no_3" name="no_3"></p> 
+3. 调整分辨率  
+**解决办法：** wm size 1024x768 (如调节为1024x768）   
+<p id="no_3" name="no_3"></p> 
+3. 调整分辨率  
+**解决办法：** wm size 1024x768 (如调节为1024x768）   
+<p id="no_3" name="no_3"></p> 
+3. 调整分辨率  
+**解决办法：** wm size 1024x768 (如调节为1024x768）   
+<p id="no_3" name="no_3"></p> 
+3. 调整分辨率  
+**解决办法：** wm size 1024x768 (如调节为1024x768）   
+<p id="no_3" name="no_3"></p> 
+3. 调整分辨率  
+**解决办法：** wm size 1024x768 (如调节为1024x768）   
 <p id="no_1" name="no_1"></p>
 1. 经常休眠, 除了第一次启动外，每次开机和切换电源后，会导致设置中的休眠时间失效  
 **解决办法：** 进入设置页面，如下操作可避免休眠问题  
