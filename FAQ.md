@@ -5,17 +5,17 @@
  - [iso 镜像安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85#install2)  
 
 ### 常见问题
-1. 安装完openthos后一般要做的事情是啥
-1. 如何安装软件包
-1. 如何安装和设置输入法 
-1. 常用的办公软件是啥
-1. 常用的上网软件有哪些?
-1. 如何看视频或电影? 
-1. 如何进行软件开发?
-1. 我喜欢命令行操作，如何使用命令行工具
-1. 是只是编辑一般的文本文件, 应该用哪种软件比较好 
-1. 我想编辑doc文件, 应该如何做
-1. 如何在线升级openthos
+1. [安装完openthos后一般要做的事情是啥](https://github.com/openthos/community-analysis/wiki/FAQ#no_22)
+1. [如何安装软件包](https://github.com/openthos/community-analysis/wiki/FAQ#no_23)
+1. [如何安装和设置输入法](https://github.com/openthos/community-analysis/wiki/FAQ#no_24)
+1. [常用的办公软件是啥](https://github.com/openthos/community-analysis/wiki/FAQ#no_25)
+1. [常用的上网软件有哪些?](https://github.com/openthos/community-analysis/wiki/FAQ#no_26)
+1. [如何看视频或电影? ](https://github.com/openthos/community-analysis/wiki/FAQ#no_27)
+1. [如何进行软件开发?](https://github.com/openthos/community-analysis/wiki/FAQ#no_28)
+1. [我喜欢命令行操作，如何使用命令行工具](https://github.com/openthos/community-analysis/wiki/FAQ#no_29)
+1. [是只是编辑一般的文本文件, 应该用哪种软件比较好 ](https://github.com/openthos/community-analysis/wiki/FAQ#no_30)
+1. [我想编辑doc文件, 应该如何做](https://github.com/openthos/community-analysis/wiki/FAQ#no_31)
+1. [如何在线升级openthos](https://github.com/openthos/community-analysis/wiki/FAQ#no_32)
 1. [经常休眠](https://github.com/openthos/community-analysis/wiki/FAQ#no_1)
 1. [OTA升级后，卡死在转圈的地方](https://github.com/openthos/community-analysis/wiki/FAQ#no_2)   
 1. [调整分辨率](https://github.com/openthos/community-analysis/wiki/FAQ#no_3)   
@@ -28,45 +28,50 @@
 1. [终端中或者as中回退键不好用](https://github.com/openthos/community-analysis/wiki/FAQ#no_10)  
 1. [如何使用打印机](https://github.com/openthos/community-analysis/wiki/FAQ#no_11)  
 1. [看PDF的时候使用Adobe无法用滚轮翻页](https://github.com/openthos/community-analysis/wiki/FAQ#no_12)  
-1. [chroot到arch后，和android文件共享问题](https://github.com/openthos/community-analysis/wiki/FAQ#no_13)  
-1. [泰捷视频无法播放视频](https://github.com/openthos/community-analysis/wiki/FAQ#no_14)  
-1. [输入法软键盘无法取消](https://github.com/openthos/community-analysis/wiki/FAQ#no_14)  
-1. [中英文输入法无法切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_14) 
+1. [chroot到arch后，和android文件共享问题](https://github.com/openthos/community-analysis/wiki/FAQ#no_13)   
+1. [QQ回车无法快捷发送信息](https://github.com/openthos/community-analysis/wiki/FAQ#no_14)
+1. [微信回车无法快捷发送信息](https://github.com/openthos/community-analysis/wiki/FAQ#no_15)
+1. [email显示效果不好](https://github.com/openthos/community-analysis/wiki/FAQ#no_16)
+1. [输入法无法切换失效](https://github.com/openthos/community-analysis/wiki/FAQ#no_17)
+1. [拷贝其它分区内容（非openthos盘符），到openthos下](https://github.com/openthos/community-analysis/wiki/FAQ#no_18)
+1. [泰捷视频无法播放视频](https://github.com/openthos/community-analysis/wiki/FAQ#no_19)  
+1. [输入法软键盘无法取消](https://github.com/openthos/community-analysis/wiki/FAQ#no_20)  
+1. [中英文输入法无法切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_21) 
 
-<p id="no_3" name="no_3"></p> 
+<p id="no_3" name="no_22"></p> 
 3. 安装完openthos后一般要做的事情是啥  
 **解决办法：** 可以参考openthos[用户使用手册](https://github.com/openthos/openthos/wiki/Openthos%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)   
-<p id="no_3" name="no_3"></p> 
+<p id="no_3" name="no_23"></p> 
 3. 如何安装软件包  
 **解决办法：** openthos中有预先安装的应用，可以在其中下载我们推荐的常用软件。 如果未找到相关应用，也可以在浏览器中打开，下载相关应用安装包，推荐选择应用商店中的应用。   
-<p id="no_3" name="no_3"></p> 
+<p id="no_3" name="no_24"></p> 
 3. 如何安装和设置输入法  
 **解决办法：** 可以在预装的应用商店中找到搜狗输入法和谷歌输入法，并在设置->语言和输入法中找到语言和输入法的设置。   
-<p id="no_3" name="no_3"></p> 
+<p id="no_3" name="no_25"></p> 
 3. 常用的办公软件是啥  
 **解决办法：** 推荐使用wps作为常用办公软件，另外如果有office帐号，也可以使用office的安卓版应用作为办公软件。   
-<p id="no_3" name="no_3"></p> 
+<p id="no_3" name="no_26"></p> 
 3. 常用的上网软件有哪些  
 **解决办法：** 浏览器、QQ、微信、泰捷视频、网易云音乐、今日头条、百度网盘、京东、淘宝等常用软件。   
-<p id="no_3" name="no_3"></p> 
+<p id="no_3" name="no_27"></p> 
 3. 如何看视频或电影  
 **解决办法：** 网络上视频推荐用泰捷视频，另外，如果在浏览器中下载了其它的视频，或者在存储设备等的本地视频，可以用VLC软件打开观看视频文件。   
-<p id="no_3" name="no_3"></p> 
+<p id="no_3" name="no_28"></p> 
 3. 如何进行软件开发  
 **解决办法：** 在安卓上做软件开发，支持android studio的运行，运行方式见[链接](https://github.com/openthos/community-analysis/wiki/openthos%E4%B8%8B%E8%BF%90%E8%A1%8Candroid-stdio%E7%AD%89%E5%9B%BE%E5%BD%A2%E5%BA%94%E7%94%A8)   
 另外，您也可以在终端中chroot到任意一个其它linux发行版，享受android图形界面的同时，使用linux的强大终端和非图形软件环境，以ubuntu为例[链接](https://github.com/openthos/community-analysis/wiki/chroot%E5%88%B0ubuntu)  
-<p id="no_3" name="no_3"></p> 
+<p id="no_3" name="no_29"></p> 
 3. 我喜欢命令行操作，如何使用命令行工具  
 **解决办法：** openthos预装了termux软件作为终端程序，其支持alt+1，alt+2等快捷键切换终端，鼠标复制粘贴，滚轮等操作，在右上的设置中可以改变其内部的字体大小（更改字体大小后，重启终端生效）。   
-<p id="no_3" name="no_3"></p> 
+<p id="no_3" name="no_30"></p> 
 3. 是只是编辑一般的文本文件, 应该用哪种软件比较好  
 **解决办法：**    
-<p id="no_3" name="no_3"></p> 
+<p id="no_3" name="no_31"></p> 
 3. 我想编辑doc文件, 应该如何做  
 **解决办法：**   
 1 打开wps或者word， 选择打开文件，找到doc文件对应的目录文件  
 2 在文件管理中找到文件，双击文件，选择打开方式为wps，或者word   
-<p id="no_3" name="no_3"></p> 
+<p id="no_3" name="no_32"></p> 
 3. 如何在线升级openthos  
 **解决办法：** 在start menu中，找到openthosOta应用程序，点击立即更新，等待应用下载完成后重新启动系统（注意：中间请勿断电）。   
 <p id="no_1" name="no_1"></p>
@@ -127,13 +132,13 @@
 > **解决办法：** 将其它盘符mount到本地目录，用cp命令拷贝过来，如其它盘符为ext4文件系统的sda4  
  `mount -t ext4 /dev/block/sda4 /data/mountpoint`  
  `cp /data/mountpoint/anyfile /data/anywhere/`   
-<p id="no_13" name="no_17"></p>  
+<p id="no_13" name="no_19"></p>  
 1. 泰捷视频无法播放视频     
 > **解决办法：** 打开泰捷视频后，等待一小段时间，视频可以正常播放    
-<p id="no_13" name="no_17"></p>  
+<p id="no_13" name="no_20"></p>  
 1. 输入法软键盘无法取消     
 > **解决办法：** 打开输入法设置，点击所用输入法，把输入法"硬件"右侧的选项关闭即可   
-<p id="no_13" name="no_17"></p>  
+<p id="no_13" name="no_21"></p>  
 1. 中英文输入法无法切换     
 > **解决办法：** 谷歌输入法中英文切换为shift， 搜狗输入法中英文切换为shift和shift+空格（英文切换中文）   
 
