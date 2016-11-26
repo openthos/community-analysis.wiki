@@ -30,7 +30,8 @@
 1. [看PDF的时候使用Adobe无法用滚轮翻页](https://github.com/openthos/community-analysis/wiki/FAQ#no_12)  
 1. [chroot到arch后，和android文件共享问题](https://github.com/openthos/community-analysis/wiki/FAQ#no_13)  
 1. [泰捷视频无法播放视频](https://github.com/openthos/community-analysis/wiki/FAQ#no_14)  
- 
+1. [输入法软键盘无法取消](https://github.com/openthos/community-analysis/wiki/FAQ#no_14)  
+1. [中英文输入法无法切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_14) 
 
 <p id="no_3" name="no_3"></p> 
 3. 安装完openthos后一般要做的事情是啥  
@@ -129,3 +130,11 @@
 <p id="no_13" name="no_17"></p>  
 1. 泰捷视频无法播放视频     
 > **解决办法：** 打开泰捷视频后，等待一小段时间，视频可以正常播放    
+<p id="no_13" name="no_17"></p>  
+1. 中英文输入法无法切换     
+> **解决办法：** 打开输入法设置，点击所用输入法，把输入法硬件右侧的选项关闭即可   
+<p id="no_13" name="no_17"></p>  
+1. 中英文输入法无法切换     
+> **解决办法：** 谷歌输入法中英文切换为shift， 搜狗输入法中英文切换为shift和shift+空格（英文切换中文）   
+
+中英文输入法无法切换
