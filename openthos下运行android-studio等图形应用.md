@@ -1,4 +1,4 @@
-##openthos下chroot 到arch linux运行android stdio等图形应用
+##openthos下chroot 到arch linux运行android studio等图形应用
 
 1. 准备工作  
     在安装openthos前，多分配一个分区（用于存arch linux文件系统）
@@ -64,7 +64,7 @@
 
   9.切换回openthos桌面，打开应用oto virtual...
   
-  10.现在可以启动应用进入linux环境， 打开终端，运行/opt下的android stdio吧
+  10.现在可以启动应用进入linux环境， 打开终端，运行/opt下的android studio吧
 
   打开一个终端
 
