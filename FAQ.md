@@ -39,6 +39,9 @@
 1. [中英文输入法无法切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_21)  
 1. [安装启动界面直接U盘启动系统](https://github.com/openthos/community-analysis/wiki/FAQ#no_33)   
 1. [终端中复制粘贴失效](https://github.com/openthos/community-analysis/wiki/FAQ#no_34)   
+
+
+
 <p id="no_3" name="no_22"></p> 
 3. 安装完openthos后一般要做的事情是啥  
 **解决办法：** 可以参考openthos[用户使用手册](https://github.com/openthos/openthos/wiki/Openthos%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)   
