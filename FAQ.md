@@ -37,8 +37,8 @@
 1. [泰捷视频无法播放视频](https://github.com/openthos/community-analysis/wiki/FAQ#no_19)  
 1. [输入法软键盘无法取消](https://github.com/openthos/community-analysis/wiki/FAQ#no_20)  
 1. [中英文输入法无法切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_21)  
-1. [安装启动界面直接U盘启动系统](https://github.com/openthos/community-analysis/wiki/FAQ#no_33)  
-
+1. [安装启动界面直接U盘启动系统](https://github.com/openthos/community-analysis/wiki/FAQ#no_33)   
+1. [终端中复制粘贴失效](https://github.com/openthos/community-analysis/wiki/FAQ#no_34)   
 <p id="no_3" name="no_22"></p> 
 3. 安装完openthos后一般要做的事情是啥  
 **解决办法：** 可以参考openthos[用户使用手册](https://github.com/openthos/openthos/wiki/Openthos%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)   
@@ -142,6 +142,9 @@
 <p id="no_13" name="no_21"></p>  
 1. 中英文输入法无法切换     
 > **解决办法：** 谷歌输入法中英文切换为shift， 搜狗输入法中英文切换为shift和shift+空格（英文切换中文）   
-<p id="no_13" name="no_21"></p>  
+<p id="no_13" name="no_33"></p>  
 1. 安装启动界面直接U盘启动系统     
 > **解决办法：** 在安装界面，选中u盘启动的选项（不要按回车进入）， 按F2，唤出安装菜单，选择安装。   
+<p id="no_13" name="no_34"></p>  
+1. 终端中复制粘贴失效     
+> **解决办法：** 在中文输入法时，终端ctl + c， ctl + v偶尔失效， 此时在终端中选中一部分文字， 按ctl + shift + v粘贴， 再到外面复制需要复制的内容， 回到终端即可以再次生效（在终端内做一次复制粘贴的操作）。    
