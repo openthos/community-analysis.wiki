@@ -36,7 +36,8 @@
 1. [拷贝其它分区内容（非openthos盘符），到openthos下](https://github.com/openthos/community-analysis/wiki/FAQ#no_18)
 1. [泰捷视频无法播放视频](https://github.com/openthos/community-analysis/wiki/FAQ#no_19)  
 1. [输入法软键盘无法取消](https://github.com/openthos/community-analysis/wiki/FAQ#no_20)  
-1. [中英文输入法无法切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_21) 
+1. [中英文输入法无法切换](https://github.com/openthos/community-analysis/wiki/FAQ#no_21)  
+1. [安装启动界面直接U盘启动系统](https://github.com/openthos/community-analysis/wiki/FAQ#no_33)  
 
 <p id="no_3" name="no_22"></p> 
 3. 安装完openthos后一般要做的事情是啥  
@@ -141,5 +142,6 @@
 <p id="no_13" name="no_21"></p>  
 1. 中英文输入法无法切换     
 > **解决办法：** 谷歌输入法中英文切换为shift， 搜狗输入法中英文切换为shift和shift+空格（英文切换中文）   
-
-中英文输入法无法切换
+<p id="no_13" name="no_21"></p>  
+1. 安装启动界面直接U盘启动系统     
+> **解决办法：** 在安装界面，选中u盘启动的选项（不要按回车进入）， 按F2，唤出安装菜单，选择安装。   
