@@ -76,8 +76,9 @@
 archlinux目录是否挂在在单独的磁盘分区上（增加数据的安全性）可以由自己判断，以下为最简单的快速运行android studio方法：
 
 1.su  
-2.scp lh@192.168.0.180:/home/lh/archlinux/install.sh /storage/emulated/legacy/  
-3.cd /storage/emulated/legacy/  
-4../install.sh  
+2.scp lh@192.168.0.180:/home/lh/archlinux/installarch.sh /system/bin/  
+3.cd /system/bin/   
+4.chmod 777 installarch.sh
+4../installarch.sh   
 
 然后每次要chroot的时候 输入arch命令就可以了
