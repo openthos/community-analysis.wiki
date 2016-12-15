@@ -78,7 +78,7 @@ archlinux目录是否挂在在单独的磁盘分区上（增加数据的安全�
 1.su  
 2.scp lh@192.168.0.180:/home/lh/archlinux/installarch.sh /system/bin/  
 3.cd /system/bin/   
-4.chmod 777 installarch.sh
-4../installarch.sh   
+4.chmod 777 installarch.sh  
+5../installarch.sh   
 
 然后每次要chroot的时候 输入arch命令就可以了
