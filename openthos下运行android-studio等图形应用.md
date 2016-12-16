@@ -73,7 +73,7 @@
   `./studio.sh`
 
 ##方法2：（目前内网可调试版本， 临时）  
-archlinux目录是否挂在在单独的磁盘分区上（增加数据的安全性）可以由自己判断，以下为最简单的快速运行android studio方法：
+archlinux目录是否挂在在单独的磁盘分区上（增加数据的安全性）可以由自己判断，以下为简单的快速运行android studio方法：
 
 1.su  
 2.scp lh@192.168.0.180:/home/lh/archlinux/installarch.sh /system/bin/  
@@ -82,3 +82,6 @@ archlinux目录是否挂在在单独的磁盘分区上（增加数据的安全�
 5../installarch.sh   
 
 然后每次要chroot的时候 输入arch命令就可以了
+
+1.arch  
+2../linuxgui.sh 1920 1080  
