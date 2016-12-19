@@ -73,7 +73,7 @@
   `./studio.sh`
 
 ##方法2：  
-archlinux目录是否挂在在单独的磁盘分区上（增加数据的安全性）可以由自己判断，以下为简单的快速运行android studio方法：
+archlinux目录是否挂在在单独的磁盘分区上（增加数据的安全性）可以由自己判断，以下为简单的快速运行android studio方法：  
 注：如不单独分配磁盘分区，需要保证安装时不是自动安装（data 分区不能太小，arch 文件系统压缩后为5G 左右）
 1.su  
 2.scp lh@192.168.0.180:/home/lh/archlinux/installarch.sh /system/bin/  
