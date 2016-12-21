@@ -156,9 +156,9 @@
 <p id="no_13" name="no_35"></p>
 1. 正常卸载优盘位置    
 > **解决办法：** 在文件管理器中， 优盘位置的右侧有个晓得向上的箭头，可以卸载优盘。  
-<p id="no_13" name="no_35"></p>
+<p id="no_13" name="no_36"></p>
 1. office无法登陆    
 > **解决办法：** 在powerpoint等应用下登陆office，不能成功，可以选择word下登陆office帐号，然后重新打开powerpoint等其它office应用    
-<p id="no_13" name="no_35"></p>
+<p id="no_13" name="no_37"></p>
 1. firefox桌面显示插件安装    
 > **解决办法：** 下载phony插件，[链接]（https://addons.mozilla.org/en-US/android/addon/phony/?src=hp-dl-featured），安装完成后，在右侧。。。的设置处，选择phony， 再在里边选择Desktop firefox。
