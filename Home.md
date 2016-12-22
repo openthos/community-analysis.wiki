@@ -4,6 +4,7 @@
 ## [OPENTHOS用户使用手册]
 ### 日常使用相关
  - [用户手册](https://github.com/openthos/openthos/wiki/Openthos%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)
+
 ### 安装相关
  - [openthos安装](https://github.com/openthos/community-analysis/wiki/%E5%AE%89%E8%A3%85)
  - [chroot到ubuntu](https://github.com/openthos/community-analysis/wiki/chroot%E5%88%B0ubuntu)
