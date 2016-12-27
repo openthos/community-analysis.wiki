@@ -41,8 +41,8 @@
 1. [终端中复制粘贴失效](https://github.com/openthos/community-analysis/wiki/FAQ#no_34)   
 1. [正常卸载优盘位置](https://github.com/openthos/community-analysis/wiki/FAQ#no_35)
 1. [office无法登陆](https://github.com/openthos/community-analysis/wiki/FAQ#no_36)
-1. [firefox桌面显示插件安装](https://github.com/openthos/community-analysis/wiki/FAQ#no_36)
-
+1. [firefox桌面显示插件安装](https://github.com/openthos/community-analysis/wiki/FAQ#no_37)
+1. [browser 不能选中一屏以外的内容](https://github.com/openthos/community-analysis/wiki/FAQ#no_38)
 
 <p id="no_3" name="no_22"></p> 
 3. 安装完openthos后一般要做的事情是啥  
@@ -161,4 +161,7 @@
 > **解决办法：** 在powerpoint等应用下登陆office，不能成功，可以选择word下登陆office帐号，然后重新打开powerpoint等其它office应用    
 <p id="no_13" name="no_37"></p>
 1. firefox桌面显示插件安装    
-> **解决办法：** 下载phony插件，[链接]（https://addons.mozilla.org/en-US/android/addon/phony/?src=hp-dl-featured），安装完成后，在右侧。。。的设置处，选择phony， 再在里边选择Desktop firefox。
+> **解决办法：** 下载phony插件，[链接]（https://addons.mozilla.org/en-US/android/addon/phony/?src=hp-dl-featured），安装完成后，在右侧。。。的设置处，选择phony， 再在里边选择Desktop firefox。  
+<p id="no_13" name="no_38"></p>
+1. browser 不能选中一屏以外的内容     
+> **解决办法：** 此时可以尝试从下往上选择，直接拖拽鼠标到上方，可以选择整个文本，规避该问题。  
