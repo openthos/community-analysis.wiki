@@ -81,13 +81,13 @@
 
 ##选择视频音频播放  
 
-![image](../IMGview/openvideo_from_FM.png)  
+![image](https://github.com/openthos/app-testing-results/blob/master/IMGview/openvideo_from_FM.png)  
 直接在文件管理器中选择多媒体文件,右击->打开,就可以选择使用VLC播放  
 当存在多个多媒体播放软件时,您可以自由选择播放器  
 
 ##添加到播放列表
 
-![image](../IMGview/list.png)
+![image](https://github.com/openthos/app-testing-results/blob/master/IMGview/list.png)
 1.VLC在启动时会自动扫描本地的多媒体文件  
 2.在"设置"->"选择要收录与媒体库的目录"添加新的目录,下面就会扫描所选的目录  
 
