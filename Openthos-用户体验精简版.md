@@ -39,3 +39,22 @@
 [删除文件和文件夹](https://github.com/openthos/desktop-analysis/blob/master/instructions/%E5%88%A0%E9%99%A4%E6%96%87%E4%BB%B6%E5%92%8C%E6%96%87%E4%BB%B6%E5%A4%B9.md)
 
 [复制或移动文件和文件夹](https://github.com/openthos/desktop-analysis/blob/master/instructions/%E5%A4%8D%E5%88%B6%E6%88%96%E7%A7%BB%E5%8A%A8%E6%96%87%E4%BB%B6%E5%92%8C%E6%96%87%E4%BB%B6%E5%A4%B9.md)
+
+
+## WPS效果图
+![](https://github.com/openthos/community-analysis/blob/master/pic/using-instractions-pic/wps.png)
+
+### wps常用功能：  
+- 1、使用wps打开文档
+  - 在左侧点击打开图标   （第一次打开文档）
+    - 点击右侧需要打开文件的位置   (如一个任意目录下的文件在“平板”内查找点击路径查找）
+  - 在左侧点击最近图标   （打开最近打开过的文档）
+    - 右侧点击要打开的文档   （若要返回，点击窗口左上角的返回按钮）
+- 2、支持新建文档
+  - 点击右下角 “+” 号， 选择自己想要创建的文件类型。
+
+- 3、支持快捷键保存wps文档  
+  - ctrl + s 选择路径和文件名，保存文件。  
+- 4、支持打印相应文档  
+  - ctrl + p 选择本地打印服务， 点击打印。
+  
