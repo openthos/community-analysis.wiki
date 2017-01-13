@@ -82,6 +82,7 @@ archlinux目录需挂在在单独的磁盘分区上，否则pacman暂时无法�
 4.chmod 777 installarch.sh  
 5.mount -t ext4 /dev/block/sda4 /data/archlinux （此处sda4为为arch准备的任意一个单独磁盘分区,改为您实际待用分区）
 5../installarch.sh   
+6.umount /data/archlinux   
 6. 修改/system/bin/arch脚本中 /dev/block/sda4 为您实际待用分区
 
 
