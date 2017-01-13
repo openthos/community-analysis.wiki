@@ -73,13 +73,17 @@
   `./studio.sh`
 
 ##方法2：  
-archlinux目录是否挂在在单独的磁盘分区上（增加数据的安全性）可以由自己判断，以下为简单的快速运行android studio方法：  
-注：如不单独分配磁盘分区，需要保证安装时不是自动安装（data 分区不能太小，arch 文件系统压缩后为5G 左右）
+archlinux目录需挂在在单独的磁盘分区上，否则pacman暂时无法直接使用（chroot后没有／的挂在点）
+（arch 文件系统压缩后为5G 左右）
+
 1.su  
 2.scp lh@192.168.0.180:/home/lh/archlinux/installarch.sh /system/bin/  
 3.cd /system/bin/   
 4.chmod 777 installarch.sh  
+5.mount -t ext4 /dev/block/sda4 /data/archlinux （此处sda4为为arch准备的任意一个单独磁盘分区,改为您实际待用分区）
 5../installarch.sh   
+6. 修改/system/bin/arch脚本中 /dev/block/sda4 为您实际待用分区
+
 
 然后每次要chroot的时候 输入arch命令就可以了
 
