@@ -43,6 +43,7 @@
 1. [office无法登陆](https://github.com/openthos/community-analysis/wiki/FAQ#no_36)
 1. [firefox桌面显示插件安装](https://github.com/openthos/community-analysis/wiki/FAQ#no_37)
 1. [browser 不能选中一屏以外的内容](https://github.com/openthos/community-analysis/wiki/FAQ#no_38)
+1. [6.0 开启arm 兼容方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_39)
 
 <p id="no_3" name="no_22"></p> 
 3. 安装完openthos后一般要做的事情是啥  
@@ -165,3 +166,10 @@
 <p id="no_13" name="no_38"></p>
 1. browser 不能选中一屏以外的内容     
 > **解决办法：** 此时可以尝试从下往上选择，直接拖拽鼠标到上方，可以选择整个文本，规避该问题。  
+<p id="no_13" name="no_39"></p>
+1. 6.0开启houdini方式：
+下载64位压缩包url ：http://goo.gl/Knnmyl  
+下载: wget http://goo.gl/Knnmyl -cO houdini.sfs  ;wget http://goo.gl/Knnmyl -cO houdini64.sfs  
+下载的文件放在 /system/etc/ 下  
+设置打开enable arm。。。。  
+命令行运行:enable_nativebridge  
