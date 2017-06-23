@@ -45,6 +45,7 @@
 1. [browser 不能选中一屏以外的内容](https://github.com/openthos/community-analysis/wiki/FAQ#no_38)
 1. [6.0 开启arm 兼容方法](https://github.com/openthos/community-analysis/wiki/FAQ#no_39)   
 1. [wps邮箱登陆不上](https://github.com/openthos/community-analysis/wiki/FAQ#no_40)   
+1. [跨版本升级遇系统界面停止错误的解决办法](https://github.com/openthos/community-analysis/wiki/FAQ#no_41)   
 
 <p id="no_3" name="no_22"></p> 
 3. 安装完openthos后一般要做的事情是啥  
@@ -177,3 +178,7 @@
 <p id="no_13" name="no_40"></p>
 1. wps邮箱登陆不上      
 > **解决办法：**  wps邮箱初次登录对于有的邮箱是登陆不上去的，需要去web网页版邮箱进行设置，步骤如下： 网页版右键->设置->左侧列表中点击“客户端POP3/SMTP/IMAP”->开启 即可。  
+<p id="no_41" name="no_41"></p>
+1. 跨版本升级遇“系统界面”停止错误的解决办法     
+> **解决办法：**  现象：升级点立即重启后进入锁屏界面，此时按enter或空格进入到桌面，不停的报系统界面及谷歌输入法已停止的错误提示。
+解决方法：rm -r data/data/com.android.systemui/  然后重启，可正常进入到桌面。
