@@ -11,6 +11,7 @@
  - 反馈：在使用中发现了问题，及时查找用户使用手册并尝试解决。如解决不了，与测试人员联系，请测试人员帮忙解决。如果是bug，则在email头加上[bug][proj name]，并发出email，让测试人员和对应开发人员很容易注意到。
  - 更新：测试人员根据自己和他人的反馈以及openthos的改进升级，及时更新openthos用户使用手册
  - 提交：在提交代码前，至少由其他人进行了review，并请专人再次review并提交。
+   具体请查看[对OpenThos系统中已有代码打补丁流程](https://github.com/openthos/system-analysis/blob/master/dm_verity_about/%E5%AF%B9OpenThos%E7%B3%BB%E7%BB%9F%E4%B8%AD%E5%B7%B2%E6%9C%89%E4%BB%A3%E7%A0%81%E6%89%93%E8%A1%A5%E4%B8%81%E6%B5%81%E7%A8%8B.md)
  - 编译镜像：请在编译前删除out目录以保证生成镜像的一致性，并为生成的img附带repo.prop文件(repo forall -c 'echo $REPO_PATH $REPO_LREV')
  
 ## 下班前
