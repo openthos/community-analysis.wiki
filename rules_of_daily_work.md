@@ -99,8 +99,8 @@
 ### 补丁流程  
 1. 相关开发人员创建本地的测试分支，在本地分支上进行相关测试
 2. 本人测试通过后，使用git diff ／ git commit / git format-patch -M HEAD^功能生成patch档
-3. 发送邮件到给测试组zhanglinping@openthos.org，系统组chenwei01@thtfpc.com，并抄送bigandroid@googlegroups.com
-4. 测试组收到邮件后，在本地仓库是创建一个临时分支，打上patch后进行复验。 系统组收邮件后，根据patch所在模块将邮件转发到相关组进行代码人工审核。
+3. 发送邮件到给测试组zhanglinping@openthos.org，系统组chenwei01@thtfpc.com，并抄送bigandroid@googlegroups.com.
+4. 测试组收到邮件后，在本地仓库是创建一个临时分支，打上patch后进行复验。 系统组收邮件后，根据patch所在模块将邮件转发到相关组进行代码人工审核。(实验室内部可以通过镜像的形式给测试组，patch放在服务器上给相关人员review)
 5. 审核通过后，审核人员回复邮件，开发人员进行代码的push推送。 如审核未通过，亦回复邮件说明原因。
 6. 补丁成功提交后，发邮件到bigandroid@googlegroups.com
 
