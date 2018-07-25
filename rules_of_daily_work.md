@@ -123,7 +123,8 @@ git checkout -b multiwindow x86/multiwindow来创建此分支到本地。
 **提交命令：** git push devorg multiwindow:refs/heads/multiwindow，有时候可能需要先同步远程，然后再打补丁提交。
 相关的同步命令是git pull devorg multiwindow:refs/heads/multiwindow
 
-### 发送邮件（以Ubuntu系统为开发系统为例）
+### 发送邮件
+- Ubuntu系统  
 **环境配置 ：** 在OPENTHOS中安装Ubuntu，在chroot Ubuntu中，apt-get install git git-mail.  
 **邮箱配置 ：** 编辑/root/.gitconfig，增加[sendmail]根栏目，不同的邮件服务器配置稍有不同，
 例如，from = chengang@emindsoft.com.cn, envelopesender = chengang@emindsoft.com.cn, 
@@ -132,3 +133,9 @@ smtpencryption = None, smtpserver = smtp.emindsoft.com.cn, smtpuser =chengang@em
 **发送邮件 ：** 下载补丁到当前目录，假设补丁文件名是000开头，发送命令是:git send-email --smtp-debug --no-validate --To 
 bigandroid@googlegroups.com 000*，然后按照提示进行相关的输入即可，例如期间需要确认，需要输入密码等。  
 也可以客户端来发送邮件，但需要注意，以纯文本的形式发出。  
+- Openthos系统（使用终端登录服务器，进入个人docker）  
+**环境配置 ：** 使用apt-get安装git-email  
+**邮箱配置 ：** 在邮箱配置好smtp服务为开启状态，然后以163邮箱为例执行命令  
+**发送邮件 ：** 生成补丁`git format -1 -o xxx.patch`，使用发送命令
+`git send-email xxx.patch —from xiaoluoyuan@163.com —to someone@email.com —smtp-server smtp.163.com —smtp-user xiaoluoyuan@163.com`
+然后输入邮箱密码即可发送
