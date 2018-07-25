@@ -135,7 +135,7 @@ bigandroid@googlegroups.com 000*，然后按照提示进行相关的输入即可
 也可以客户端来发送邮件，但需要注意，以纯文本的形式发出。  
 - Openthos系统（使用终端登录服务器，进入个人docker）  
 **环境配置 ：** 使用apt-get安装git-email  
-**邮箱配置 ：** 在邮箱配置好smtp服务为开启状态，然后以163邮箱为例执行命令  
-**发送邮件 ：** 生成补丁`git format -1 -o xxx.patch`，使用发送命令
+**邮箱配置 ：** 在邮箱配置好smtp服务为开启状态  
+**发送邮件 ：** (以163邮箱为例)执行命令生成补丁`git format -1 -o xxx.patch`，使用发送命令
 `git send-email xxx.patch —from xiaoluoyuan@163.com —to someone@email.com —smtp-server smtp.163.com —smtp-user xiaoluoyuan@163.com`
 然后输入邮箱密码即可发送
